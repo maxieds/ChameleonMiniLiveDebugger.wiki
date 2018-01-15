@@ -8,9 +8,19 @@ This application is an interactive NFC debugging and logging tool for Android us
 
 # Screenshots and hardware setup
 
-Roughly 1/4 of the buttons on the Tools Menu tab are status markers so that if you move around testing different door readers you have ways to denote this in the resulting log files. The colors are for highlighting and most of the rest are commands or configure-select options built-in to the Chameleon command line.
+### Live Logging Interface:
+<img src="https://user-images.githubusercontent.com/22165688/34923450-fc88e840-f969-11e7-9362-ad49841fe5d4.png" width="250" />
 
-![](https://lh3.googleusercontent.com/ynNA--ki29-ksA-VKcU4TFWKn_SLNOcuHDtifrSJuCTcoqwCPM5EaVvG38wpZEnos6k7=h900-rw)
-![](https://lh3.googleusercontent.com/PMxje3vda65LheZfTQjmQ7rmzVF0munVe4_ql_zA0CA91ziZo7KAvzJlBurCx56BIlY=h900-rw)
-![](https://lh3.googleusercontent.com/4vN4Wbu9JDS0PnactYnDvD6OGD8ACycQQGWxqCe0sAqBr1XIskVfc1SAO_HGrPL2gD0=h900-rw)
-![](https://lh3.googleusercontent.com/RV8U_BZfpKZFqF1765SCrfvBl5qsgpbnlxGPsQlw43HrF6Xp32c4f0zRXULo2FgFSg=h900-rw)
+### Tools Menu:
+<img src="https://user-images.githubusercontent.com/22165688/34923371-34be690c-f969-11e7-90a7-e1d7c74476d6.png" width="250" />
+<img src="https://user-images.githubusercontent.com/22165688/34923374-34df3880-f969-11e7-9244-89c155926170.png" width="250" />
+<img src="https://user-images.githubusercontent.com/22165688/34923375-34e9fda6-f969-11e7-8537-874cb7e96c78.png" width="250" />
+
+### Logging Tools Menu:
+<img src="https://user-images.githubusercontent.com/22165688/34923372-34c7c2b8-f969-11e7-8b57-5a100ac012c9.png" width="250" />
+
+### Export Tab:
+<img src="https://user-images.githubusercontent.com/22165688/34923373-34d27ac8-f969-11e7-8ba3-245a3101911a.png" width="250" />
+
+### Sample Output of the Logging Data to PlainText File:
+<img src="https://user-images.githubusercontent.com/22165688/34923369-34a7ec90-f969-11e7-9fde-13e6ca988d02.png" width="250" />
