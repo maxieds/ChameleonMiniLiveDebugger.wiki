@@ -25,3 +25,10 @@ This application is an interactive NFC debugging and logging tool for Android us
 
 ### Sample Output of the Logging Data to PlainText File:
 <img src="https://user-images.githubusercontent.com/22165688/34923369-34a7ec90-f969-11e7-9fde-13e6ca988d02.png" width="250" />
+
+### Themes: 
+<img src="https://user-images.githubusercontent.com/22165688/35045020-77f2ed80-fb60-11e7-82dc-ac085d7bbc8d.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35045021-77fdec26-fb60-11e7-8194-b699c8ac1dad.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35045022-7808a5bc-fb60-11e7-84c0-98b144792ff9.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35045023-7816b738-fb60-11e7-8a7e-c8cf26859059.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35046912-6acacdf2-fb66-11e7-8b29-78a63797e788.png" width="300" />
