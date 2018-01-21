@@ -10,6 +10,42 @@ To get started with the app, you will need to install some version of it on your
 
 ### Tools Menu
 
+#### Setting Configurations
+
+#### Running Global Device Commands
+
+#### Reader-Specific (ISO14443A_READER Reader Mode) Commands
+
+#### Tweaking Misc Status Settings
+
+#### Advanced Chameleon Shell Commands
+
+#### Peripheral Actions and Setting the LOGMODE
+
 ### Logging Tools Menu
 
+#### Applying Batch Operations to Logs
+
+#### Highlighting Logs
+
+#### Annotating Logs by Metadata Commands
+
 ### Export Tab
+
+#### Export Raw Logging Data to HTML / Native BIN / Plaintext Ascii
+
+#### Downloading Internal Logs and Card Data via XModem
+
+#### Other Import / Export Features
+
+## Other Features
+
+### APDU Analysis of Logging Data
+
+### Wishlist Features
+
+#### Log Replay
+
+#### Search Functionality 
+
+#### Computing Entropy of Log Payloads
