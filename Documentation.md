@@ -6,6 +6,8 @@ To get started with the app, you will need to install some version of it on your
 
 ## Menus in the Application
 
+### Device Status and Application Information
+
 ### Logging Tab
 
 ### Tools Menu
