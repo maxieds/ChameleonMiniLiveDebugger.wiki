@@ -1,3 +1,15 @@
+_**Chameleon Mini Live Debugger**_
+* [Play Store](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger)
+* [Play Store (non-Free)](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid)
+* [Releases](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases/latest)
+* [Issues](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues) 
+* [Beta Projects](https://github.com/maxieds/ChameleonMiniLiveDebugger/projects)
+
+_**Project Wiki:**_
+* [Main Page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki)
+* [User Documentation](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation)
+* [Screenshots](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
+
 _**Chameleon Mini Links:**_
 * [Chameleon Mini Firmware](https://github.com/emsec/ChameleonMini)
 * [Getting Started](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__getting_started.html)
