@@ -4,46 +4,19 @@
 
 ![](https://lh3.googleusercontent.com/XYwp2Od4TPSX_yW9zWHsKXW79HiineG_o2ALji9kRCFRdwnfpuw7obGoRwMyTwdqGzY=w300-rw)
 
-This application is an interactive NFC debugging and logging tool for Android using the [Chameleon Mini](https://github.com/emsec/ChameleonMini) Rev. g boards using [this](https://www.amazon.com/gp/product/B00CXAC1ZW/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1) USB cable (or some variant thereof). The Chameleon Mini is a hardware tool for NFC debugging, card emulation, security testing, reconnaissance, and general purpose debugging over this interface. These small card-sized NFC emulator devices are able to clone contact-less cards and RFID tags and sniff the raw RF-framed data sent over the interface without the overhead of Android's prohibitive NFC stack. Recent versions of the Chameleon boards (Rev. >= g) have the option to perform *LIVE* logging with the device where the raw logs are printed to the console in real time. This application provides a portable interface to be used with the live logging features of the device for on the go and stealth NFC card reader debugging and testing. A Beta testing version of the application is now available on the [Play Store](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger). 
+This application is an interactive NFC debugging and logging tool for Android using the [Chameleon Mini](https://github.com/emsec/ChameleonMini) Rev. g boards using [this](https://www.amazon.com/gp/product/B00CXAC1ZW/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1) USB cable (or some variant thereof). The Chameleon Mini is a hardware tool for NFC debugging, card emulation, security testing, reconnaissance, and general purpose debugging over this interface. These small card-sized NFC emulator devices are able to clone contact-less cards and RFID tags and sniff the raw RF-framed data sent over the interface without the overhead of Android's prohibitive NFC stack. Recent versions of the Chameleon boards (Rev. >= g) have the option to perform LIVE logging with the device where the raw logs are printed to the console in real time. This application provides a portable interface to be used with the live logging features of the device for on the go and stealth NFC card reader debugging and testing. A Beta testing version of the application is now available on the [Play Store](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger). There are also current [themed versions](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki#themes) of the app available for download on the [releases](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases) page.
 
-# Screenshots and hardware setup
+# Documentation
 
-### Live Logging Interface:
-<img src="https://user-images.githubusercontent.com/22165688/34923450-fc88e840-f969-11e7-9362-ad49841fe5d4.png" width="250" />
+* See the [Wiki main page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki) for more information.
+* See the [Wiki screenshots page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots) (also [Issue #4](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/4) and [Issue #7](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/7)) for screenshots 
+* See the [Wiki documentation page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation) for more information about usage of the app
 
-### Tools Menu:
-<img src="https://user-images.githubusercontent.com/22165688/34923371-34be690c-f969-11e7-90a7-e1d7c74476d6.png" width="250" />
-<img src="https://user-images.githubusercontent.com/22165688/34929656-1b3b261c-f993-11e7-8448-1d590be1b429.png" width="250" />
-<img src="https://user-images.githubusercontent.com/22165688/34926076-36b4fbb0-f97b-11e7-8fba-6545a15aa28a.png" width="250" />
-<img src="https://user-images.githubusercontent.com/22165688/34923375-34e9fda6-f969-11e7-8537-874cb7e96c78.png" width="250" />
+# Licensing and Credits
 
-### Logging Tools Menu:
-<img src="https://user-images.githubusercontent.com/22165688/34923372-34c7c2b8-f969-11e7-8b57-5a100ac012c9.png" width="250" />
+For all intensive reasonable non-commercial applications this app is free to use and modify provided a link to the original project webpage and the author information remain intact in the revisions (i.e., at minimum a copy of this README.md file and a link to the [source repo](https://github.com/maxieds/ChameleonMiniLiveDebugger) must be included with any re-distribution). Call this licensing scheme GPL-like. The bulk of the pretty stylized freeware icons used by the app were obtained from the [Flat Icon site](flaticon.com) and their lovely sized transparent PNG conversions of these images.
 
-### Export Tab:
-<img src="https://user-images.githubusercontent.com/22165688/34923373-34d27ac8-f969-11e7-8ba3-245a3101911a.png" width="250" />
+# Donations / Contributing to the Project
 
-### Sample Output of the Logging Data to PlainText File:
-<img src="https://user-images.githubusercontent.com/22165688/34923369-34a7ec90-f969-11e7-9fde-13e6ca988d02.png" width="250" />
-
-### Themes: 
-<img src="https://user-images.githubusercontent.com/22165688/35045020-77f2ed80-fb60-11e7-82dc-ac085d7bbc8d.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35045021-77fdec26-fb60-11e7-8194-b699c8ac1dad.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35045022-7808a5bc-fb60-11e7-84c0-98b144792ff9.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35045023-7816b738-fb60-11e7-8a7e-c8cf26859059.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35046912-6acacdf2-fb66-11e7-8b29-78a63797e788.png" width="300" />
-
-### "Paid" Flavor Themes: 
-(See [Issue #7](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/7))
-<img src="https://user-images.githubusercontent.com/22165688/35196718-fe332aea-fea3-11e7-9ea0-edbbe8c61e02.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196719-fe3c6704-fea3-11e7-8234-640b946664eb.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196720-fe4556b6-fea3-11e7-9432-17c48abcc9ae.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196721-fe53cde0-fea3-11e7-94e5-0439f9e685f4.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196722-fe5dc1c4-fea3-11e7-9f00-4e4b70387a40.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196769-8c2da654-fea4-11e7-8c4e-d966b6eea9b4.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196723-fe67e1a4-fea3-11e7-8545-edc51bed604d.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196724-fe72abc0-fea3-11e7-9e38-313398fdb31a.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196725-fe7bedb6-fea3-11e7-9cb5-b41eb43f73fb.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196726-fe87c1f4-fea3-11e7-8239-0af2c179725a.png" width="300" />
-<img src="https://user-images.githubusercontent.com/22165688/35196727-fe91eddc-fea3-11e7-9404-5578e70693ac.png" width="300" />
-
+The app is freeware so instead of adding a PayPal account for good Samaritan user donations, I will just point out that I would like to have another couple of these devices to play with and loan to friends for another private app I'm developing. If anyone finds this app useful and has the resources to donate an extra Chameleon or two (any revision should do the trick), please contact me. I'd also be interested in obtaining one of the Rev. E boards for testing with the app and some of the Proxmark hardware for coding related applications. There is also a [paid release](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid) available from the Play Store for $5 which includes other features such as color profiles and themes for the UI. The price tag is reasonable given the chunk of change needed to acquire a Chameleon Mini device to run with the app, so please contribute to the development of the project by installing this release if you find the app useful for your GUI logging and device configuration needs.
+Additionally, you can contribute to the development of the app by providing [debugging information](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/1) and [feature requests](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/2) on the [issues thread](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues) for the project. 
