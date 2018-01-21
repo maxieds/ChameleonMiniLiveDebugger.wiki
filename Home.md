@@ -32,3 +32,18 @@ This application is an interactive NFC debugging and logging tool for Android us
 <img src="https://user-images.githubusercontent.com/22165688/35045022-7808a5bc-fb60-11e7-84c0-98b144792ff9.png" width="300" />
 <img src="https://user-images.githubusercontent.com/22165688/35045023-7816b738-fb60-11e7-8a7e-c8cf26859059.png" width="300" />
 <img src="https://user-images.githubusercontent.com/22165688/35046912-6acacdf2-fb66-11e7-8b29-78a63797e788.png" width="300" />
+
+### "Paid" Flavor Themes: 
+(See [Issue #7](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/7))
+<img src="https://user-images.githubusercontent.com/22165688/35196718-fe332aea-fea3-11e7-9ea0-edbbe8c61e02.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196719-fe3c6704-fea3-11e7-8234-640b946664eb.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196720-fe4556b6-fea3-11e7-9432-17c48abcc9ae.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196721-fe53cde0-fea3-11e7-94e5-0439f9e685f4.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196722-fe5dc1c4-fea3-11e7-9f00-4e4b70387a40.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196769-8c2da654-fea4-11e7-8c4e-d966b6eea9b4.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196723-fe67e1a4-fea3-11e7-8545-edc51bed604d.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196724-fe72abc0-fea3-11e7-9e38-313398fdb31a.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196725-fe7bedb6-fea3-11e7-9cb5-b41eb43f73fb.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196726-fe87c1f4-fea3-11e7-8239-0af2c179725a.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/35196727-fe91eddc-fea3-11e7-9404-5578e70693ac.png" width="300" />
+
