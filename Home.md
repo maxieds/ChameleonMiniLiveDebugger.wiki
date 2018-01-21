@@ -1,5 +1,3 @@
-![](https://i.imgur.com/f3sqcTF.png)
-
 # Welcome to the Chameleon Mini Live Debugger Wiki!
 
 ![](https://lh3.googleusercontent.com/XYwp2Od4TPSX_yW9zWHsKXW79HiineG_o2ALji9kRCFRdwnfpuw7obGoRwMyTwdqGzY=w300-rw)
