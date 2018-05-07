@@ -9,7 +9,7 @@ To get started with the app, you will need to install some version of it on your
 ### Device Status and Application Information
 
 The device status bar always appears at the top of the application under the application name. 
-Among other indications, it provides an overview of the current device configuration (i.e., reader mode, sniffer mode, etc.), the device UID if any, icons to indicate new logs and USB connection status (see lower left), other status items about the device refreshed approximately every 8-10 seconds, and finally icons to display an "about the app" page and exit the application (middle far right). 
+Among other indications, it provides an overview of the current device configuration (i.e., reader mode, sniffer mode, etc.), the device UID if any, icons to indicate new logs and USB connection status (see lower left), other status items about the device refreshed approximately every 8-10 seconds, and finally icons to display an "about the app" page and exit the application (middle far right). Themes can be changed by clicking on the gear button at the top of the app. 
 
 ### Logging Tab
 
@@ -37,14 +37,10 @@ This is a secondary tools tab aimed at helping the user manipulate the existing 
 
 #### Other Import / Export Features
 
+### Search Tab
+
+### APDU Tab
+
 ## Other Features
 
 ### APDU Analysis of Logging Data
-
-### Wishlist Features
-
-#### Log Replay
-
-#### Search Functionality 
-
-#### Computing Entropy of Log Payloads
