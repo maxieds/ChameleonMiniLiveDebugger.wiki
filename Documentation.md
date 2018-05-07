@@ -34,7 +34,7 @@ This is a secondary tools tab aimed at helping the user manipulate the existing 
 
 ### Export Tab
 
-The *Export tab* allows users to export the log data to HTML / native BIN / plaintext ascii formats, upload/download card images via XModem, and load [stock card dumps](https://github.com/emsec/ChameleonMini/tree/master/Dumps) into the device. There is also a (currently beta) feature that allows users to clone MFU cards within range of the device. 
+The *Export tab* allows users to export the log data to HTML / native BIN / plaintext ascii formats, upload/download card images via XModem, and load [stock card dumps](https://github.com/emsec/ChameleonMini/tree/master/Dumps) into the device. *Note that to use the pre-installed dump images or to load an image via XModem, the board first needs to be put into the configuration to be loaded via the top of the Tools menu.* There is also a (currently beta) feature that allows users to clone MFU cards within range of the device. 
 
 <img width="250" src="https://user-images.githubusercontent.com/22165688/39683552-2a97542a-5184-11e8-854e-0f3d11496fff.png" />
 
