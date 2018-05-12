@@ -16,3 +16,4 @@ _**Chameleon Mini Links:**_
 * [Command Line (non-GUI)](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html)
 * [Card Configurations](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__configurations.html)
 * [Log Entry Format](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__log.html)
+* RevE Board [Terminal Command](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Terminal-Commands) Usage
