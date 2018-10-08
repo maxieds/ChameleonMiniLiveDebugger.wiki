@@ -7,6 +7,7 @@ _**Chameleon Mini Live Debugger**_
 
 _**Project Wiki:**_
 * [Main Page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki)
+* [Privacy Policy](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/UserPrivacyPolicy)
 * [User Documentation](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation)
 * [Screenshots](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
 
