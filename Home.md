@@ -1,4 +1,4 @@
-# Welcome to the Chameleon Mini Live Debugger Wiki!
+# Chameleon Mini Live Debugger WIKI
 
 ![](https://user-images.githubusercontent.com/22165688/35208652-67f4bc1e-ff17-11e7-9373-c609656f7cca.png)
 
