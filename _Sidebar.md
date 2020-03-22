@@ -18,7 +18,6 @@
 * [Donations and support](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Donations)
 * [External links](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ExternalChameleonLinks)
 * [Free versus paid](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/FreeVersusPaidApplicationFlavors)
-* [Forthcoming features (TODO)](https://github.com/maxieds/ChameleonMiniLiveDebugger/projects/2)
 * [Getting started](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/GettingStarted)
 * [Privacy policy](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/UserPrivacyPolicy)
 * [Screenshots](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
