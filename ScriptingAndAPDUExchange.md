@@ -1,0 +1,1 @@
+# Scripting and APDU command exchange in the application
