@@ -30,7 +30,6 @@
 * [Exporting](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ExportFeatures)
 * [Config settings](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ConfigAndSettings)
 * [Live logger](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/LoggingFeatures)
-* [Overview (Old User Documentation)](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation)
 * [Peripherals](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonPeripherals)
 * [Scripting and APDU](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ScriptingAndAPDUExchange)
 * [Slots view](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/SlotSettingsView)
