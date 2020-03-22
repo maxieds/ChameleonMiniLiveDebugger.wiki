@@ -9,7 +9,7 @@
 ### :vibration_mode: Installation
 * [Latest release APK](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/CustomInstallation#install-from-the-signed-latest-release-apk)
 * [Play Store (Free)](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger)
-* [Play Store (Paid)](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid)\
+* [Play Store (Paid)](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid)
 * [Roll your own](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/CustomInstallation#compile-and-roll-your-own)
 
 ### :speech_balloon: Key Links
