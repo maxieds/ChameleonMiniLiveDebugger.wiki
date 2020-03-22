@@ -1,3 +1,0 @@
-# Support of Desfire Chip Configurations with the Chameleon
-
-More information will be posted here eventually. For information about the default configurations supported out-of-the-box with the Chameleon device see [this page](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__configurations.html) (also some hidden MFU functionality documented [here](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_configuration_8h_source.html)) and [this GUI documentation](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation/_edit#tools-menu).
