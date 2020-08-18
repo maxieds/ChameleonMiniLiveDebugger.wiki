@@ -2,7 +2,7 @@
 
 ## Hardware donations
 
-An active list of hardware donations by users and corporations to support my development of this application is maintained in the about view:
+An active list of hardware donations by users and corporations to support my development of this application is maintained in the about view -- ⓘ --:
 
 <img src="https://user-images.githubusercontent.com/22165688/90468285-397ed480-e0e4-11ea-929c-c334b21b2784.png" width="300" />
 
