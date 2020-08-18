@@ -1,1 +1,0 @@
-# Free versus paid application flavors on Play Store
