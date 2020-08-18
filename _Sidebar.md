@@ -13,7 +13,6 @@
 * [Roll your own](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/CustomInstallation#compile-and-roll-your-own)
 
 ### :speech_balloon: Key Links
-* [Bugs and new features](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/BugReportingAndFeatureRequests)
 * [Donations and support](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Donations)
 * [External links](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ExternalChameleonLinks)
 * [Getting started](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/GettingStarted)
