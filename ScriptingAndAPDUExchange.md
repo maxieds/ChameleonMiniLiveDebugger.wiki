@@ -1,6 +1,6 @@
 # Scripting and APDU command exchange in the application
 
-## APDU command exchange
+## Direct (raw) APDU command exchange
 
 There are a couple of ``SEND`` and ``SEND_RAW`` commands to transfer APDU-style sequences of bytes to the device documented in the [chameleon commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html). Additionally, a long time ago (in a galaxy, not so far away ...) I started wondering how to spawn an ad-hoc NFC device connections much like the [standard Android NFC connection API](https://developer.android.com/reference/android/nfc/package-summary) would give users. The result is seen in the following application sub-tab:
 
