@@ -1,1 +1,7 @@
 # User themes configuration
+
+There is a settings gear icon that can be accessed at the top right navigation in the toolbar within the application. It brings up a dialog to change themes by name (basically, effectively allowing users to select their choice of customizable color palettes -- "cyberpunk" hacker app style, quoth someone years ago):
+
+<img src="https://user-images.githubusercontent.com/22165688/90468288-3a176b00-e0e4-11ea-84d4-e8f9256bbc0e.png" width="300" />
+
+Historically, in the days pre [my Fall 2020 discourse with Google about its choice of ethics and bad behavior](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/26), the distinction between the *Free* and *Paid* flavors of the application on *Play Store* (for Android devices) was an extra set of user themes. Those options disabled in the above image may eventually be incorporated into all releases of the application off of *Play Store*. Anyone who choses to [roll their own binary](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/CustomInstallation#compile-and-roll-your-own) for my application, can of course automatically chose to install the *Paid* flavor by default with Droid platform developer options (now the recommended install route). 
