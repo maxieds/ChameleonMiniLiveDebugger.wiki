@@ -20,7 +20,7 @@
 * [Free versus paid](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/FreeVersusPaidApplicationFlavors)
 * [Getting started](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/GettingStarted)
 * [Privacy policy](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/UserPrivacyPolicy)
-* [Screenshots](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
+* [Screenshots (historical)](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
 
 ### :information_source: Core Features
 * [Commands](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonCommands)
