@@ -22,7 +22,6 @@
 ### :information_source: Core Features
 * [Commands](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonCommands)
 * [Configurations](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonConfigurations)
-* [Cloning tags](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/CloningNFCTags)
 * [Exporting](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ExportFeatures)
 * [Config settings](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ConfigAndSettings)
 * [Live logger](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/LoggingFeatures)
