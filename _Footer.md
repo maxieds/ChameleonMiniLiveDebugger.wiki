@@ -2,4 +2,4 @@ Please :star2:[star](https://github.com/maxieds/ChameleonMiniLiveDebugger/starga
 
 <hr/>
 
-*Please stop supporting the big bad mammoth Google troll, named Giggly by me -- tee, he he -- indeed, towing the line, so to speak, by sitting atop Microsoft's great OSS firewall fortress over here at GitHub, and giving them the finger with me!* (--[Issue #26](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/26)) :speak_no_evil: :ok_woman: :speak_no_evil:
+*Please stop supporting the big bad mammoth Google troll, named Giggly by me -- tee, he he -- indeed, toeing the line, so to speak, by sitting atop Microsoft's great OSS firewall fortress over here at GitHub, and giving them the finger with me!* (--[Issue #26](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/26)) :speak_no_evil: :ok_woman: :speak_no_evil:
