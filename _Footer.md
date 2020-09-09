@@ -1,5 +1,1 @@
 Please :star2:[star](https://github.com/maxieds/ChameleonMiniLiveDebugger/stargazers):star2: the project and/or rate the application on [Play Store](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger). Any new bugs or feature requests can be issued on the [issues](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues) thread for the project. If you use the application on a regualar basis or find it useful please consider doing what you can to [donate hardware to the project](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Donations), or [support the developer](https://www.patreon.com/maxieds).
-
-<hr/>
-
-*Please stop supporting the big bad mammoth Google troll, named Giggly by me -- tee, he he -- indeed, toeing the line, so to speak, by sitting atop Microsoft's great OSS firewall fortress over here at GitHub, and giving them the finger with me!* (--[Issue #26](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/26)) :speak_no_evil: :ok_woman: :speak_no_evil:
