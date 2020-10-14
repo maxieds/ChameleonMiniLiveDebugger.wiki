@@ -2,12 +2,18 @@
 
 ## Direct (raw) APDU command exchange
 
-There are a couple of ``SEND`` and ``SEND_RAW`` commands to transfer APDU-style sequences of bytes to the device documented in the [chameleon commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html). Additionally, a long time ago (in a galaxy, not so far away ...) I started wondering how to spawn an ad-hoc NFC device connections much like the [standard Android NFC connection API](https://developer.android.com/reference/android/nfc/package-summary) would give users. The result is seen in the following application sub-tab:
+There are a couple of ``SEND`` and ``SEND_RAW`` commands to transfer APDU-style sequences of bytes to the device documented in the [chameleon commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html). The usage available in the app is summarized as follows:
 
-<img src="https://user-images.githubusercontent.com/22165688/90468279-384da780-e0e4-11ea-9e93-fa0a93f7b968.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/96054475-b661cc80-0e4f-11eb-852b-2b336819ce7a.png" width="300" />
 
-This sub-tab enables users to grok, or otherwise lookup in realtime, particular APDU command combinations from a detailed, multi-device-spec dictionary compiled [from within the app source](https://github.com/maxieds/ChameleonMiniLiveDebugger/tree/master/app/src/main/res/raw).
+<img src="https://user-images.githubusercontent.com/22165688/96056686-3cccdd00-0e55-11eb-8b11-592184b6d70e.png" width="300" />
+
+This subtab enables users to grok, or otherwise lookup in realtime, particular APDU command combinations from a detailed, multi-device-spec dictionary compiled [from within the app source](https://github.com/maxieds/ChameleonMiniLiveDebugger/tree/master/app/src/main/res/raw).
 
 ## Scripting
 
-*This feature is a work in progress (under construction).* In principle, the idea is to run a short shell-like script with a list of in-order [commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html) recognized by the Chameleon device terminal, or otherwise encode notation for directly transferring a sequence of bitwise APDU commands to the device. 
+*This feature is a work in progress (under construction).* In principle, the idea is to run a short shell-like script with a list of in-order [commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html) recognized by the Chameleon device terminal, or otherwise encode notation for directly transferring a sequence of bitwise APDU commands to the device. A complete spec of what should eventually work to script operations on/with a live Chameleon device is given in the points [in this overview](https://github.com/maxieds/ChameleonMiniLiveDebugger/projects/3). The script parser / lever will be done with ANTLR4 (in Java) as an imported Android library. This is a very powerful and robust way to provide support for otherwise complicated grammars.
+
+A sketch to the application intended functionality is seen below:
+
+<img src="https://user-images.githubusercontent.com/22165688/96054479-b6fa6300-0e4f-11eb-83d7-b7dc15e3c107.png" width="300" />
