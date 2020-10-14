@@ -10,6 +10,6 @@
 
 ## In-app documentation view
 
-In a pinch, a listing of core documents giving the information linked off of [this page](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html) (once upon a time, circa 2018), is available in the application by clicking on the information button -- (❓) -- in the upper right toolbar navigation:
+In a pinch, a listing of core documents giving the information linked off of [this page](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html) (circa 2018), is available in the application by clicking on the information button in the upper right toolbar navigation:
 
-<img src="https://user-images.githubusercontent.com/22165688/90468287-397ed480-e0e4-11ea-93e4-2b75f09dc4ef.png" width="300" />
+<img src="https://user-images.githubusercontent.com/22165688/96057285-984b9a80-0e56-11eb-86c6-62e8a4fcb2d6.png" width="300" /><img src="https://user-images.githubusercontent.com/22165688/90468287-397ed480-e0e4-11ea-93e4-2b75f09dc4ef.png" width="300" />
