@@ -2,7 +2,6 @@
 
 ### :lizard:  WIKI Front
 * [Main Page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki)
-* [FAQ](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/FAQ)
 * [GitHub issues](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues)
 * [Latest releases](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases/latest)
 
