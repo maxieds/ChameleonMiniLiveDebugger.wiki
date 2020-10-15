@@ -1,23 +1,18 @@
-# Chameleon Mini Live Debugger WIKI
+# Chameleon Mini Live Debugger Wiki
 
-![](https://user-images.githubusercontent.com/22165688/35208652-67f4bc1e-ff17-11e7-9373-c609656f7cca.png)
+The Chameleon Mini is a hardware tool for NFC debugging, card emulation, security testing, reconnaissance, and general purpose debugging over this interface. These small card-sized NFC emulator devices are able to clone contact-less cards and RFID tags and sniff the raw RF-framed data sent over the interface without the overhead of Android's prohibitive NFC stack.
+This application is an interactive NFC debugging and logging tool for Android using the [Chameleon Mini](https://github.com/emsec/ChameleonMini) RevG (and RevE). It is attached to the Android device via a [serial USB](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/GettingStarted) cable. Recent versions of the Chameleon boards (>= RevG) have the option to perform LIVE logging with the device where the raw logs are printed to the console in real time. This application provides a portable interface that is designed to be combined with the ``LOGMODE=LIVE`` logging features of the device for on the go and stealth NFC card reader debugging and testing. 
 
-This application is an interactive NFC debugging and logging tool for Android using the [Chameleon Mini](https://github.com/emsec/ChameleonMini) Rev. g boards using [this](https://www.amazon.com/gp/product/B00CXAC1ZW/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1) USB cable (or some variant thereof). The Chameleon Mini is a hardware tool for NFC debugging, card emulation, security testing, reconnaissance, and general purpose debugging over this interface. These small card-sized NFC emulator devices are able to clone contact-less cards and RFID tags and sniff the raw RF-framed data sent over the interface without the overhead of Android's prohibitive NFC stack. Recent versions of the Chameleon boards (Rev. >= g) have the option to perform LIVE logging with the device where the raw logs are printed to the console in real time. This application provides a portable interface to be used with the live logging features of the device for on the go and stealth NFC card reader debugging and testing. 
+# Credits and support for the project
 
-The application is available in two flavors ([free](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid)) and ([paid](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger)) on the Play Store. This is probably the easiest and most reliable way to install the application since updates will be automatically applied and installed on the target machines as they are rolled out into production (please use the production releases instead of the artifact beta testing APKs as they are updated much more frequently). Signed APKs (the same ones uploaded to Google) are also provided periodically on the [releases page](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases/latest) for the project.
+The author thanks users, labs and Chameleon Mini device resalers who have donated time and hardware to helping me keep this
+CMLD application running at high quality. Donations of Chameleon Mini hardware have been made available to the
+developer of this application at free or reduced cost by the following contributors and third parties:
+* The **KAOS team** (Kasper and Oswald) and original proprietors of the Chameleon RevG hardware / firmware sources (their [retail site](https://shop.kasper.it/). 
+* The **Lab401 team** who have been primary merchants and supporters of the Chameleon Proxgrind RevG revisions (with Bluetooth) and the Tiny variations ([their social media profile](https://www.facebook.com/pages/category/Electronics/Lab401-306470190007231/). 
+* **Steve O'Shea** (courtesy of [Advanced Processing Systems Pte Ltd.](https://apsystems.com.sg)) for providing recent bluetooth enabled devices for testing and ensuring forthcoming wireless connection support in the application. 
 
-# Documentation
+The nice freeware icons used by the app were obtained from [FlatIcon](flaticon.com) and their
+lovely sized transparent PNG enabled conversions of these images to many standard sizes. The GIMP image editor on
+Linux has also been used to create custom icons and colored logos for this application.
 
-* See the [Releases page](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases) for current non-development source code snapshots and recent APK downloads
-* See the [Wiki main page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki) for more information.
-* See the [Wiki screenshots page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots) (also [Issue #4](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/4) and [Issue #7](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/7)) for screenshots 
-* See the [Wiki documentation page](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Documentation) for more information about usage of the app
-
-# Licensing and Credits
-
-For all intensive reasonable non-commercial applications this app is free to use and modify provided a link to the original project webpage and the author information remain intact in the revisions (i.e., at minimum a copy of this README.md file and a link to the [source repo](https://github.com/maxieds/ChameleonMiniLiveDebugger) must be included with any re-distribution). Call this licensing scheme GPL-like. The bulk of the pretty stylized freeware icons used by the app were obtained from the [Flat Icon site](flaticon.com) and their lovely sized transparent PNG conversions of these images.
-
-# Donations / Contributing to the Project
-
-The app is freeware so instead of adding a PayPal account for good Samaritan user donations, I will just point out that I would like to have another couple of these devices to play with and loan to friends for another private app I'm developing. If anyone finds this app useful and has the resources to donate an extra Chameleon or two (any revision should do the trick), please contact me. I'd also be interested in obtaining one of the Rev. E boards for testing with the app and some of the Proxmark hardware for coding related applications. There is also a [paid release](https://play.google.com/store/apps/details?id=com.maxieds.chameleonminilivedebugger.paid) available from the Play Store for $5 which includes other features such as color profiles and themes for the UI. The price tag is reasonable given the chunk of change needed to acquire a Chameleon Mini device to run with the app, so please contribute to the development of the project by installing this release if you find the app useful for your GUI logging and device configuration needs.
-Additionally, you can contribute to the development of the app by providing [debugging information](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/1) and [feature requests](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues/2) on the [issues thread](https://github.com/maxieds/ChameleonMiniLiveDebugger/issues) for the project. 
