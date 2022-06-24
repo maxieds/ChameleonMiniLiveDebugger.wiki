@@ -5,7 +5,7 @@ An up to date list of the permissions in the most recent versions of the CMLD ap
 You can locate the list of permissions for the version of CMLD installed on your Android device by Google Play Store 
 by navigating to the ``Manifest.xml`` file in the source code for the 
 [release of that build](https://github.com/maxieds/ChameleonMiniLiveDebugger/releases). 
-The application does not perform malicious operations. No personally identifying information 
+The application does not perform any intentionally malicious operations. No personally identifying information 
 about the phone nor its user is collected remotely by CMLD. The application is available freely without the need for in-app purchases or externally sourced advertisements. Any other security concerns about the use of user data and the resources on Android OS may be resolved by [reading the GPL source code](https://github.com/maxieds/ChameleonMiniLiveDebugger).
 
 ## Explanation and rationale for permissions required by the application
