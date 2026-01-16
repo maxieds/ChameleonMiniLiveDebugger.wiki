@@ -12,4 +12,4 @@ A work in progress (see [current active issue](https://github.com/maxieds/Chamel
 git clone https://github.com/maxieds/ChameleonMiniLiveDebugger.git
 ``` 
 
-Then proceed to compile the binary APK for the application using [Android Studio](https://developer.android.com/studio). It will incur you enabling [Android platform developer options](https://developer.android.com/studio/debug/dev-options) on your phone to install this way.
+Then proceed to compile the binary APK for the application using [Android Studio](https://developer.android.com/studio). It will incur you enabling [Android platform developer options](https://developer.android.com/studio/debug/dev-options) on your phone to install this way. Note that the ``antlr`` (ANTLR-4) command must be installed in the Android Studio (or user) working shell path.
