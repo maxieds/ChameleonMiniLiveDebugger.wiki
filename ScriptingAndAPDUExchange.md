@@ -17,3 +17,28 @@ This subtab enables users to grok, or otherwise lookup in realtime, particular A
 A sketch to the application intended functionality is seen below:
 
 <img src="https://user-images.githubusercontent.com/22165688/96054479-b6fa6300-0e4f-11eb-83d7-b7dc15e3c107.png" width="300" />
+
+### Update (early Spring of 2026):
+
+I am back working actively on the CMLD project and on the work-in-progress scripting functionality. 
+Demonstrations of the syntax that is supported by the built-in script parsers are found in 
+[this sample directory](https://github.com/maxieds/ChameleonMiniLiveDebugger/tree/master/app/src/main/SampleScripts). 
+For example, the following script shows supported functionality:
+```bash
+$cmdOutput = $$("CONFIG=MF_DESFIRE")
+Printf("CMD-RESP(%03d) [%s] ... \n", $cmdOutput->respCode, $cmdOutput->respText)
+
+$cmdOutput = $$("CONFIG?")
+Printf("CmdName=%s (%d) [%s] -> %s %s / %s\n", 
+       $cmdOutput->cmdName, $cmdOutput->respCode, $cmdOutput->respText,
+       $cmdOutput->data, $cmdOutput->isError ? "XX" : "OK", 
+       $cmdOutput->isTimeout ? "TMT" : "NO-TMT")
+
+myBkptLabel:
+
+$tagUID = $$("UID?")
+$tagUID = Replace($tagUID, "..(?!$)", "$0" + ":")
+Print("Tag UID = ", $tagUID)
+
+Exit(0)
+```
