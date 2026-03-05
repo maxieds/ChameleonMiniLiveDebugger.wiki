@@ -1,15 +1,10 @@
 # Scripting
 
-*This feature is a work in progress (under construction).* In principle, the idea is to run a short shell-like script with a list of in-order [commands](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__command_line.html) recognized by the Chameleon device terminal, or otherwise encode notation for directly transferring a sequence of bitwise APDU commands to the device. A complete spec of what should eventually work to script operations on/with a live Chameleon device is given in the points [in this overview](https://github.com/maxieds/ChameleonMiniLiveDebugger/projects/3). The script parser / lever will be done with ANTLR4 (in Java) as an imported Android library. This is a very powerful and robust way to provide support for otherwise complicated grammars.
+*This feature is a work in progress (under construction).* 
 
-A sketch to the application intended functionality is seen below:
+**TODO:** Add up-to-date screenshots.
 
-<img src="https://user-images.githubusercontent.com/22165688/96054479-b6fa6300-0e4f-11eb-83d7-b7dc15e3c107.png" width="300" />
-
-## Update (early Spring of 2026):
-
-I am back working actively on the CMLD project and on the work-in-progress scripting functionality. 
-Demonstrations of the syntax that is supported by the built-in script parsers are found in 
+The functions that are supported by the integrated ``antlr4`` scripting language can be grepped by browsing [this lexer file](https://github.com/maxieds/ChameleonMiniLiveDebugger/blob/master/app/src/main/java/com/maxieds/chameleonminilivedebugger/ScriptingAPI/ChameleonScriptLexer.g4). Demonstrations of the syntax that is supported by the built-in script parsers are found in 
 [this sample directory](https://github.com/maxieds/ChameleonMiniLiveDebugger/tree/master/app/src/main/SampleScripts). 
 For example, the following script shows supported functionality:
 ```bash
@@ -29,4 +24,35 @@ $tagUID = Replace($tagUID, "..(?!$)", "$0" + ":")
 Print("Tag UID = ", $tagUID)
 
 Exit(0)
+```
+Another sample script is reproduced as follows:
+```bash
+$sampleKeysList = {{
+     "ffffffffffff",
+     "a0a1a2a3a4a5",
+     "d3f7d3f7d3f7",
+     "a0b0c0d0e0f0",
+     "a1b1c1d1e1f1",
+     "a0a1a2a3a4a5",
+     "b0b1b2b3b4b5",
+     "4d3a99c351dd",
+     "1a982c7e459a",
+     "000000000000",
+     "d3f7d3f7d3f7",
+     "aabbccddeeff"
+}}
+
+/* Task 1: Fetch and report the Mifare Classic tag UID: */
+$uidResp = $$("SEND_RAW FF CA 00 00 00")
+if ($uidResp->isError) {
+     Print(">>> Tag did not respond with a UID string.\n")
+} else {
+     $uidStr = Replace($uidResp->data, "..(?!$)", "$0:")
+     Printf(">>> Tag UID: %s\n", $uidStr)
+}
+
+/* Task 2: Load Authentication Keys (into reader key slot 00|01): */
+$mfKeyStr = Substr($knownKeysList[0], 0, 6)
+$chamLoadStr = Sprintf("SEND_RAW FF 82 00 00 06 %s", Replace($mfKeyStr, "..(?!$)", "$0 "))
+$chamLoadResult = $$($chamLoadStr)
 ```
