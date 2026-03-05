@@ -7,7 +7,7 @@
 * [Log Entry Format](https://rawgit.com/emsec/ChameleonMini/master/Doc/Doxygen/html/_page__log.html)
 * [RevE Board Terminal Command Usage](https://github.com/iceman1001/ChameleonMini-rebooted/wiki/Terminal-Commands)
 * [Other GUI Applications for the Chameleon](https://github.com/emsec/ChameleonMini/wiki/External-Contributions)
-* [Firmware mod to support DESFire tag emulation](https://github.com/maxieds/ChameleonMiniDESFireStack)
+* [Firmware mod to support DESFire tag emulation (dated)](https://github.com/maxieds/ChameleonMiniDESFireStack): <br/>See also: [EMSEC-PR-287](https://github.com/emsec/ChameleonMini/pull/287), [EMSEC-PR-314](https://github.com/emsec/ChameleonMini/pull/314), [EMSEC-PR-319](https://github.com/emsec/ChameleonMini/pull/319) and [EMSEC-PR-351](https://github.com/emsec/ChameleonMini/pull/351) (to date). 
 
 ## In-app documentation view
 
