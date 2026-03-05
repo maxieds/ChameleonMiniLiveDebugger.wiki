@@ -25,6 +25,6 @@
 * [Config Settings](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ConfigAndSettings)
 * [Live Logger](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/LoggingFeatures)
 * [Peripherals](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonPeripherals)
-* [Scripting](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Scripting)
+* [Scripting Language](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Scripting)
 * [Slots View](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/SlotSettingsView)
 * [Themes](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Themes)
