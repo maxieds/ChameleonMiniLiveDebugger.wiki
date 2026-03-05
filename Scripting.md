@@ -1,8 +1,12 @@
 # Scripting
 
-*This feature is a work in progress (under construction).* 
+*NOTE: This feature is a work in progress (under construction).* 
 
-**TODO:** Add up-to-date screenshots.
+## Screenshots of the UI
+
+<img width="250" alt="Scripting settings" src="https://private-user-images.githubusercontent.com/22165688/558827696-b2bacb46-674a-4ae8-a9b5-fa64d818ed78.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NzI3MjgxNjcsIm5iZiI6MTc3MjcyNzg2NywicGF0aCI6Ii8yMjE2NTY4OC81NTg4Mjc2OTYtYjJiYWNiNDYtNjc0YS00YWU4LWE5YjUtZmE2NGQ4MThlZDc4LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjAzMDUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYwMzA1VDE2MjQyN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWEwZjQ5NzA5Mjc0NzM0M2Y4NjNhNTY2ZTZjMjk0NTBjY2Q0N2NkNmFmZDA2NjJiY2JhNTM5YzJjNDdjNWVlMWImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.twsE1t7wiR1BIBXOI9ypfxs9bJLjjxtRc_ZSGAqkT4s" />
+
+## Example syntax and mini-language references
 
 The functions that are supported by the integrated ``antlr4`` scripting language can be grepped by browsing [this lexer file](https://github.com/maxieds/ChameleonMiniLiveDebugger/blob/master/app/src/main/java/com/maxieds/chameleonminilivedebugger/ScriptingAPI/ChameleonScriptLexer.g4). Demonstrations of the syntax that is supported by the built-in script parsers are found in 
 [this sample directory](https://github.com/maxieds/ChameleonMiniLiveDebugger/tree/master/app/src/main/SampleScripts). 
