@@ -5,7 +5,7 @@ This application is an interactive NFC debugging and logging tool for Android us
 
 ## Anecdotes on the NFC hacker app
 
-Uncle Kevin Mitnick was a good friend of my late husband. An engagement present was to introduce me to his 2600 editor list adjacency pal: *Gucci pet - BEEP, BEEP, BEEP! (tell me more)* Kevin always gave me a hard time about my computer-wise technical skillset, which I assumed was somewhat sexist in nature. When I finally got to contribute a FOSS "*hacker app*" that people actually use, I decided that for the few women in my room, we should be able to hack in hot pink - if she feels like it. This was the genesis of the "*Chicky*" theme for the CMLD app. I think that this stylized NFC hacker app could easily appear as an accessory in this generation's *Hackers* (the movie). And I'm happy about that.
+Uncle Kevin Mitnick was a good friend of my late husband. An engagement present was to introduce me to his 2600 editor list adjacency pal: *Gucci pet - BEEP, BEEP, BEEP! (tell me more)* Kevin always gave me a hard time about my computer-wise technical skillset, which I always assumed was somewhat sexist in nature. When I finally got to contribute a FOSS "*hacker app*" that people actually use, I decided that for the few women in my room, we should be able to hack in hot pink - if she feels like it. This was the genesis of the "*Chicky*" theme for the CMLD app. I think that this stylized NFC hacker app could easily appear as an accessory in this generation's *Hackers* (the movie). And I'm happy about that.
 
 ## Credits and support for the project
 
