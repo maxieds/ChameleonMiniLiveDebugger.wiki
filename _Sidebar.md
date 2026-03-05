@@ -18,12 +18,13 @@
 * [Screenshots (historical)](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Screenshots)
 
 ### :information_source: Core Features
+* [APDU Exchange](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/APDUExchange)
 * [Commands](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonCommands)
 * [Configurations](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonConfigurations)
 * [Exporting](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ExportFeatures)
 * [Config settings](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ConfigAndSettings)
 * [Live logger](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/LoggingFeatures)
 * [Peripherals](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ChameleonPeripherals)
-* [Scripting and APDU](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/ScriptingAndAPDUExchange)
+* [Scripting](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Scripting)
 * [Slots view](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/SlotSettingsView)
 * [Themes](https://github.com/maxieds/ChameleonMiniLiveDebugger/wiki/Themes)
